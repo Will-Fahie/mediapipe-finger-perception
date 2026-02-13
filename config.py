@@ -1,0 +1,18 @@
+import cv2
+
+# Camera settings
+CAMERA_WIDTH = 640
+CAMERA_HEIGHT = 480
+CAMERA_INDEX = 0
+
+# MediaPipe settings
+MAX_NUM_HANDS = 2
+MIN_DETECTION_CONFIDENCE = 0.7
+MIN_TRACKING_CONFIDENCE = 0.5
+
+# Display settings
+WINDOW_NAME = "Finger Counter"
+FONT = cv2.FONT_HERSHEY_SIMPLEX
+FONT_SCALE = 2
+FONT_COLOR = (0, 255, 0)  # Green
+FONT_THICKNESS = 3
